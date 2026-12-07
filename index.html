@@ -2367,7 +2367,12 @@ const RESOURCES = {
   U03L03:{notes:"files/U03L03-Notes.pdf", hw:"https://ulcalgebraii.com/files/U03L03-HW.pdf"},
   U03L04:{notes:"files/U03L04-Notes.pdf", hw:"https://ulcalgebraii.com/files/U03L04-HW.pdf"},
   U03L05:{notes:"files/U03L05-Notes.pdf", hw:"https://ulcalgebraii.com/files/U03L05-HW.pdf"},
-  U03L06:{notes:"files/U03L06-Notes.pdf", hw:"https://ulcalgebraii.com/files/U03L06-HW.pdf"}
+  U03L06:{notes:"files/U03L06-Notes.pdf", hw:"https://ulcalgebraii.com/files/U03L06-HW.pdf"},
+  U03L07:{hw:"https://ulcalgebraii.com/files/U03L07-HW.pdf"},
+  U03L08:{hw:"https://ulcalgebraii.com/files/U03L08-HW.pdf"},
+  U03L09:{hw:"https://ulcalgebraii.com/files/U03L09-HW.pdf"},
+  U03L10:{hw:"https://ulcalgebraii.com/files/U03L10-HW.pdf"},
+  U03L11:{hw:"https://ulcalgebraii.com/files/U03L11-HW.pdf"}
 };
 const fileLink = (u,l,c) => /^files\/[\w.-]+\.pdf$/.test(u || "") ? `<a href="${u}" target="_blank" rel="noopener">${l}</a>` : /^\/_blob\//.test(u || "") ? `<a href="${u}" data-pdf="${u}" data-title="${nice(c)} ${l}" target="_blank" rel="noopener">${l}</a>` : /^https:\/\//.test(u || "") ? `<a href="${u}" target="_blank" rel="noopener">${l}</a>` : "";
 const resLinks = c => { const r = RESOURCES[c] || {}; return [fileLink(r.cw,r.cwl||"Classwork",c), fileLink(r.notes,"Notes",c), fileLink(r.mc,"MC packet",c)].filter(Boolean).join(""); };
@@ -3100,6 +3105,18 @@ const KHAN = {
   [
    "Evaluate logarithms",
    "https://www.khanacademy.org/math/algebra-home/alg-exp-and-log/alg-introduction-to-logarithms/e/logarithms_1",
+   "Practice"
+  ]
+ ],
+ "U03L08": [
+  [
+   "Graphing logarithmic functions (example 1)",
+   "https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:transformations/x2ec2f6f830c9fb89:log-graphs/v/graphing-logarithmic-functions-1",
+   "Video"
+  ],
+  [
+   "Graphs of logarithmic functions",
+   "https://www.khanacademy.org/math/algebra2/x2ec2f6f830c9fb89:transformations/x2ec2f6f830c9fb89:log-graphs/e/graphs-of-exponentials-and-logarithms",
    "Practice"
   ]
  ],
