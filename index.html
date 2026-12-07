@@ -859,7 +859,7 @@ header a.navsubmit:focus-visible{outline:3px solid #2f6df0;outline-offset:2px}
   <section id="view-home">
     <p class="date" id="today-label"></p>
     <div class="homebtns"><a id="iabtn" href="https://docs.google.com/forms/d/e/1FAIpQLScPl_IM7oz4hwcMCPBEs2KGVnJ0QaBjx3pxOIIp_Tda5mrcUg/viewform" target="_blank" rel="noopener" hidden>Q1 IA reflection form</a><button type="button" id="annbtn" hidden></button><a id="teachbtn" href="#teach">Teach me something</a><button type="button" id="tourbtn">Take the tour</button></div>
-    <a class="studybig" id="studybig" href="files/U3-Quiz1-Study.html" hidden><b>Study for Wednesday’s Unit 3 Quiz 1</b><span>A mock quiz. The notes pages. Every lesson page with videos.</span></a>
+    <a class="studybig" id="studybig" href="files/U3-Quiz2-Study.html" hidden><b>Study for Monday’s Unit 3 Quiz 2</b><span>A mock quiz. The notes pages. Every lesson page with videos.</span></a>
     <a class="latebig" href="files/Late-Work.html"><b>Missing work? Turn it in late</b><span>Every homework and classwork assignment you can still turn in for a late grade.</span></a>
     <section class="board" aria-labelledby="study-title">
       <div class="kicker" id="study-kicker"></div>
@@ -2509,7 +2509,7 @@ function route(){
   document.title = (home ? "" : (sub ? SECTIONS.find(s => s[0] === sub)[1] : k[1]) + " | ") + "Mr. Hooshmand’s Algebra II Classroom";
 }
 addEventListener("hashchange", route); route();
-{ const sb = $("studybig"); if (sb) sb.hidden = new Date() >= new Date(2026, 11, 5); }
+{ const sb = $("studybig"); if (sb) sb.hidden = new Date() >= new Date(2026, 11, 15); }
 // Section menu: one dropdown instead of a row of tabs.
 (function(){
   const dd = $("navdd"), btn = $("navbtn"), panel = $("nav");
